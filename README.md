@@ -3,7 +3,7 @@
 * 🧬 Backend engineer with a background in human genomics (EMBL-EBI, Sable Bio)
 * 🛠️ I build APIs and data pipelines, including tools researchers use to interpret genetic variants
 * 🛡️ Interested in technical AI safety and biosecurity
-* 🤖 Currently building [AI Safety Digest](https://olaaustine.github.io/aisafety-digest/)
+
 
 ---
 
